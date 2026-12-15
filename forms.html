@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forms | Hasnain Ali Digital Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">HASNAIN ALI DIGITAL HUB.</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="forms.html" class="nav-cta">Forms</a>
+    </nav>
+    <div class="controls">
+      <button id="sfxToggle" class="pill-btn" type="button">&#128266; UI SFX: ON</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <p class="eyebrow">CLIENT &amp; PROJECT FORM</p>
+      <h1>Contact Hasnain Ali Digital Hub</h1>
+      <p class="section-sub">Netlify Forms ready &mdash; submissions appear automatically in your Netlify dashboard.</p>
+
+      <form
+        name="hasnain-ali-digital-hub-form"
+        method="POST"
+        data-netlify="true"
+        netlify-honeypot="bot-field"
+        class="card form-grid"
+      >
+        <input type="hidden" name="form-name" value="hasnain-ali-digital-hub-form" />
+        <p hidden>
+          <label>Do not fill this out: <input name="bot-field" /></label>
+        </p>
+
+        <label>
+          Full Name
+          <input type="text" name="full_name" placeholder="Enter your full name" required />
+        </label>
+
+        <label>
+          Email Address
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+
+        <label>
+          Phone / WhatsApp
+          <input type="tel" name="phone" placeholder="+92 300 0000000" />
+        </label>
+
+        <label>
+          Service Category
+          <select name="service" required>
+            <option value="">Choose a service</option>
+            <option value="Graphic Designing">&#127912; Graphic Designing</option>
+            <option value="Web Development">&#128187; Web Development</option>
+            <option value="Computer Solutions">&#128421; Computer Solutions</option>
+            <option value="Business & Branding">&#128161; Business &amp; Branding</option>
+          </select>
+        </label>
+
+        <label>
+          Project Details
+          <textarea name="details" rows="5" placeholder="Share your design, website, or business idea..." required></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-primary">Send Request &rarr;</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>HASNAIN ALI DIGITAL HUB</strong> &bull; Hasnain Ali &bull; Son of Niyaz Ali &#128081;</p>
+    <p>&copy; 2026 Hasnain Ali Digital Hub | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
